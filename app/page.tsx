@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AudioWaveform, Orbit } from "lucide-react";
+import { AudioWaveform, FileStack, Orbit } from "lucide-react";
 
 const TOOLS = [
   {
@@ -15,6 +15,13 @@ const TOOLS = [
     title: "8D Audio Converter",
     description:
       "Ubah lagu jadi audio spasial 8D — suara mengorbit mengelilingi kepala, plus reverb & EQ.",
+  },
+  {
+    href: "/pdf-merge",
+    icon: FileStack,
+    title: "PDF Merger",
+    description:
+      "Gabungkan banyak file PDF jadi satu dokumen — atur urutan halaman dengan drag & drop.",
   },
 ];
 

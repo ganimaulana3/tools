@@ -11,6 +11,7 @@ const STATIC_ROUTES: Array<{
   { path: "", priority: 1 },
   { path: "/slowed-reverb", priority: 0.8 },
   { path: "/8d-audio", priority: 0.8 },
+  { path: "/pdf-merge", priority: 0.8 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
