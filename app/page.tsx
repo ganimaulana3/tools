@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AudioWaveform } from "lucide-react";
+import { AudioWaveform, Orbit } from "lucide-react";
 
 const TOOLS = [
   {
@@ -8,6 +8,13 @@ const TOOLS = [
     title: "Slowed + Reverb",
     description:
       "Pelankan tempo, atur pitch, reverb, dan EQ — semua diproses lokal di browser.",
+  },
+  {
+    href: "/8d-audio",
+    icon: Orbit,
+    title: "8D Audio Converter",
+    description:
+      "Ubah lagu jadi audio spasial 8D — suara mengorbit mengelilingi kepala, plus reverb & EQ.",
   },
 ];
 
