@@ -76,4 +76,11 @@ export const jpDictionary = {
             privacyNote: "プライバシー保護：処理は100%ブラウザ内で完結し、サーバーへのアップロードは行われません。",
         },
     },
+    cookieConsent: {
+        title: "Cookieを使用しています",
+        description: "言語設定などのCookieに加え、同意いただいた場合はパーソナライズ広告にもCookieを使用します。",
+        learnMore: "プライバシーポリシー",
+        accept: "すべて許可",
+        decline: "必須のみ",
+    },
 } as const;

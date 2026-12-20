@@ -76,4 +76,11 @@ export const enDictionary = {
             privacyNote: "100% Private: All audio is processed locally in your browser with zero server uploads.",
         },
     },
+    cookieConsent: {
+        title: "We use cookies",
+        description: "We use cookies for your preferences (language) and, with your consent, for personalized ads.",
+        learnMore: "Privacy Policy",
+        accept: "Accept all",
+        decline: "Essential only",
+    },
 } as const;

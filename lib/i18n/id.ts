@@ -76,4 +76,11 @@ export const idDictionary = {
             privacyNote: "100% Aman & Privat: Semua proses dilakukan langsung di perangkatmu tanpa mengunggah file ke server.",
         },
     },
+    cookieConsent: {
+        title: "Kami menggunakan cookie",
+        description: "Kami menggunakan cookie untuk preferensi Anda (bahasa) dan, dengan persetujuan Anda, untuk iklan yang dipersonalisasi.",
+        learnMore: "Kebijakan Privasi",
+        accept: "Setuju semua",
+        decline: "Hanya yang perlu",
+    },
 } as const;
