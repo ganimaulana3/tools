@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AudioWaveform, FileStack, Orbit } from "lucide-react";
+import { AudioWaveform, FileArchive, FileStack, Orbit } from "lucide-react";
 
 const TOOLS = [
   {
@@ -22,6 +22,13 @@ const TOOLS = [
     title: "PDF Merger",
     description:
       "Gabungkan banyak file PDF jadi satu dokumen — atur urutan halaman dengan drag & drop.",
+  },
+  {
+    href: "/pdf-compress",
+    icon: FileArchive,
+    title: "PDF Compressor",
+    description:
+      "Perkecil ukuran file PDF dengan memilih level kompresi — hasil tetap lokal di browser.",
   },
 ];
 
