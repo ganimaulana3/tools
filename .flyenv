@@ -1,0 +1,2 @@
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+$env:PATH = 'C:\Program Files\FlyEnv-Data\app\nodejs\v26.13.1;' + $env:PATH #FlyEnv-ID-woe3rqxQdODjpAMCYt7A8lbW7KgJvIAP
